@@ -1,3 +1,10 @@
-### Basic Examples
+### Clone the repository
+```
+git clone https://github.com/ginnocen/MachineLearningHEP.git
+```
 
-Code is available in the [examples folder](https://github.com/pshihn/rough/tree/master/docs/examples).
+### Install the package and the needed packages: 
+```
+python setup.py install
+```
+
