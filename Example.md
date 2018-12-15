@@ -4,7 +4,7 @@ In this tutorial you will learn how to optimize the selection the decay of a rar
 in a proton-proton collision. The main goal is to optimize the selection of the Lambda_c meson in order
 to increase the statistical significance of its peak. Lets go through the exercise step by step. 
 
-![](https://github.com/ginnocen/MachineLearningHEP/master/figures/Lambda_peak.png)
+![](https://github.com/ginnocen/wikiML/blob/master/figures/Lambda_peak.png)
 
 ## Get some input data!
 Download from lxplus the two files that contain data and Monte Carlo Lambda_c candidate in proton-proton collisions collected with the ALICE detector at CERN. From the main folder of the repository, execute the following lines replacing <my_cern_user> with your NICE name :
