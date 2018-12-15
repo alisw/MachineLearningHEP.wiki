@@ -10,4 +10,4 @@ This page provides is meant to guide you through the MachineLearningHEP package.
 
 # Get started!
 
-![](https://github.com/ginnocen/MachineLearningHEP/tree/master/figures/ALICE_all.png)
+![](https://github.com/ginnocen/wikiML/blob/master/figures/ALICE_all.png)
