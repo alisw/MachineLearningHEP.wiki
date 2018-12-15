@@ -1,6 +1,6 @@
 Welcome to ML in high-energy physics!
 ==================
-![](https://github.com/ginnocen/MachineLearningHEP/master/figures/LHCparticle.jpg)
+![](https://github.com/ginnocen/MachineLearningHEP/tree/master/figures/LHCparticle.jpg)
 
 This page provides is meant to guide you through the MachineLearningHEP package.
 - In [Prerequisites](https://github.com/ginnocen/wikiML/wiki/Prerequisites) you will find instructions for setting up your environment 
@@ -10,4 +10,4 @@ This page provides is meant to guide you through the MachineLearningHEP package.
 
 # Get started!
 
-![](https://github.com/ginnocen/MachineLearningHEP/master/figures/ALICE_all.png)
+![](https://github.com/ginnocen/MachineLearningHEP/tree/master/figures/ALICE_all.png)
