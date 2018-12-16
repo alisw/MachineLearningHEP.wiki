@@ -12,7 +12,8 @@ The main challenge for us is being able to discriminate between:
 As shown in the Figure above, the signal component is visible as a peak in a histogram of invariant mass. We want to enhance this peak, and in particular increase the signal over background ratio of this signal. 
 
 ## How can we isolate signal and background for the training? 
-Since we extract the amount of signal on a statistical basis (via a fit) we cannot know in data if one candidate is a s signal or a background candidate. We can however use a trick to prepare our machine learning sample. We therefore get signal events from dedicated simulations where we identify signal candidates. On the other side, we get background candidates from real data after excluding the region we can have real signals (side-bands).    
+Since we extract the amount of signal on a statistical basis (via a fit) we cannot know in data if one candidate is a s signal or a background candidate. We can however use a trick to prepare our machine learning sample. We therefore get signal events from dedicated simulations where we identify signal candidates. On the other side, we get background candidates from real data after excluding the region we can have real signals (green regions in the figure).    
+![](https://github.com/ginnocen/wikiML/blob/master/figures/SideBands.png)
 
 ## How can we do it?
 Selection variables (or features) can be used to discriminate between signal and background candidates. 
