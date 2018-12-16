@@ -12,7 +12,7 @@ The main challenge for us is being able to discriminate between:
 
 ## How can we do it?
 Selection variables (or features) can be used to discriminate between signal and background candidates. 
-
+![](https://github.com/ginnocen/wikiML/blob/master/figures/SelectionVar.png)
 
 ## Get some input data!
 Download from lxplus the two files that contain data and Monte Carlo Lambda_c candidate in proton-proton collisions collected with the ALICE detector at CERN. From the main folder of the repository, execute the following lines replacing <my_cern_user> with your NICE name :
