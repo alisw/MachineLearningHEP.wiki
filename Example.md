@@ -5,7 +5,7 @@ in a proton-proton collision and heavy-ion collisions at the Large Hadron Collid
 ![](https://github.com/ginnocen/wikiML/blob/master/figures/Lambda_peak.png)
 
 ## The challenge!
-Lambda_c mesons are short lived particles few fractions of seconds after their production very close to the main interaction point of the collisions. Experimentally they can be identified by looking at their decay products. 
+\Lambda mesons are short lived particles few fractions of seconds after their production very close to the main interaction point of the collisions. Experimentally they can be identified by looking at their decay products. 
 
 The main challenge for us is being able to discriminate between:
 - real (or signal) Lambda_c candidates
