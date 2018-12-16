@@ -56,7 +56,7 @@ By setting the parameter
 ``` 
 loadsampleoption = 1
 ``` 
-you prepare the ML sample. In our analysis case, 1000 signal candidates will be taken from Monte-Carlo simulations and 1000 background candidates will be taken from data in a region of mass where no signal is present (called side-band regions).
+you prepare the ML sample. In our analysis case, signal candidates will be taken from Monte-Carlo simulations and 100 background candidates will be taken from data in a region of mass where no signal is present (called side-band regions).
 
 ### Prepare your training and testing sample : 
 By activating one (or more) of these bit you will activate different types of algorithms. 
