@@ -24,6 +24,8 @@ mkdir inputroot
 scp <my_cern_user>@lxplus.cern.ch:/afs/cern.ch/work/g/ginnocen/public/exampleInputML/*.root .
 ``` 
 
+If you don't have a lxplus account, you can find the same files in this dropbox folder: [dropbox](https://www.dropbox.com/sh/a9zviv7fz0dv7co/AABMNfZWzxUFUd8VszbAwlSRa?dl=0)
+
 ## Run the optimisation
 The file doclassification_regression.py in the folder machine_learning_hep is the main script you will use to perform the analysis. This macro provides several functionalities. 
 
