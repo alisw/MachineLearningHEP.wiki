@@ -4,12 +4,15 @@ In this tutorial you will learn how to optimize the selection the decay of a rar
 in a proton-proton collision and heavy-ion collisions at the Large Hadron Collider at CERN.
 ![](https://github.com/ginnocen/wikiML/blob/master/figures/Lambda_peak.png)
 
-## The challenge!
-\Lambda mesons are short lived particles few fractions of seconds after their production very close to the main interaction point of the collisions. Experimentally they can be identified by looking at their decay products. 
-
+## The challenge: separate signal from background!
+Lambda(c) mesons are short lived particles few fractions of seconds after their production very close to the main interaction point of the collisions. Experimentally they can be identified by looking at their decay products. 
 The main challenge for us is being able to discriminate between:
-- real (or signal) Lambda_c candidates
-- fake (background) candidates produced in the random association of particles, abundantly produced in these high-energy collisions. 
+- real (or signal) candidates
+- fake (background) candidates, not coming from a real decay, but produced in the random association of uncorrelated particles
+
+## How can we do it?
+Selection variables (or features) can be used to discriminate between signal and background candidates. 
+
 
 ## Get some input data!
 Download from lxplus the two files that contain data and Monte Carlo Lambda_c candidate in proton-proton collisions collected with the ALICE detector at CERN. From the main folder of the repository, execute the following lines replacing <my_cern_user> with your NICE name :
