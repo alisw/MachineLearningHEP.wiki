@@ -1,10 +1,11 @@
 # Perform a heavy-ion optimisation! 
 
 In this tutorial you will learn how to optimize the selection the decay of a rare particle produced 
-in a proton-proton collision. The main goal is to optimize the selection of the Lambda_c meson in order
-to increase the statistical significance of its peak. Lets go through the exercise step by step. 
-
+in a proton-proton collision and heavy-ion collisions at the Large Hadron Collider at CERN.
 ![](https://github.com/ginnocen/wikiML/blob/master/figures/Lambda_peak.png)
+
+## The challenge!
+Lambda_c mesons are short lived particles few fractions of seconds after their production very close to the main interaction point of the collisions. Experimentally they can be identified by looking at their decay products. The main challenge for us is being able to discriminate between real (or signal) Lambda_c candidates and or fake (background) candidates. The first ones are really Lambda_c mesons, while the second ones are just produced in the random association of particles, which are largely produced in these high-energy collisions. 
 
 ## Get some input data!
 Download from lxplus the two files that contain data and Monte Carlo Lambda_c candidate in proton-proton collisions collected with the ALICE detector at CERN. From the main folder of the repository, execute the following lines replacing <my_cern_user> with your NICE name :
