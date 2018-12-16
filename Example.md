@@ -13,7 +13,7 @@ As shown in the Figure above, the signal component is visible as a peak in a his
 
 ## How can we do it?
 Selection variables (or features) can be used to discriminate between signal and background candidates. 
-As shown in the plot below, the distributions of the selection variables can be significantly different for signal and background candidates. We want to define an optimal selection, which makes use of all the useful selection variables to increase the purity of our signal sample. The complete list of selection variable for this analysis (and for all the others) can be found in our database file [database](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/data/database_ml_parameters.yml)
+As shown in the plot below, the distributions of the selection variables can be significantly different for signal and background candidates. We want to define an optimal selection, which makes use of all the useful selection variables to increase the purity of our signal sample. The complete list of selection variable for this analysis (and for all the others) can be found in our database file [Lambda(c) variables](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/data/database_ml_parameters.yml#L63)
 ![](https://github.com/ginnocen/wikiML/blob/master/figures/SelectionVar.png)
 
 ## Get some input data!
