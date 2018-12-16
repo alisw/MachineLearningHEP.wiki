@@ -1,7 +1,7 @@
 # Perform a heavy-ion optimisation! 
 
 In this tutorial you will learn how to optimize the selection the decay of a rare particle produced 
-in a proton-proton collision and heavy-ion collisions at the Large Hadron Collider at CERN.
+in a proton-proton collision and heavy-ion collisions at the Large Hadron Collider at CERN. The goal of the exercise is to measure in proton-proton and heavy-ion collision the production rate of these particles, which carries very fundamental information about  
 ![](https://github.com/ginnocen/wikiML/blob/master/figures/Lambda_peak.png)
 
 ## The challenge: separate signal from background!
@@ -9,9 +9,11 @@ Lambda(c) mesons are short lived particles few fractions of seconds after their 
 The main challenge for us is being able to discriminate between:
 - real (or signal) candidates
 - fake (background) candidates, not coming from a real decay, but produced in the random association of uncorrelated particles
+As shown in the Figure above, the signal component is visible as a peak in a histogram of invariant mass. We want to enhance this peak, and in particular increase the signal over background ratio of this signal. 
 
 ## How can we do it?
 Selection variables (or features) can be used to discriminate between signal and background candidates. 
+As shown in the plot below, the distributions of the selection variables can be significantly different for signal and background candidates. We want to define an optimal selection, which makes use of all the useful selection variables to increase the purity of our signal sample. 
 ![](https://github.com/ginnocen/wikiML/blob/master/figures/SelectionVar.png)
 
 ## Get some input data!
