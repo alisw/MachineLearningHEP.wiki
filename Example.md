@@ -40,19 +40,19 @@ mkdir inputroot
 scp <my_cern_user>@lxplus.cern.ch:/afs/cern.ch/work/g/ginnocen/public/exampleInputML/*.root .
 ``` 
 
-If you don't have a lxplus account, you can find the same files in this dropbox folder: [dropbox](https://www.dropbox.com/sh/a9zviv7fz0dv7co/AABMNfZWzxUFUd8VszbAwlSRa?dl=0)
+If you don't have a lxplus account, you can find the same files in this dropbox folder: [inputroot](https://www.dropbox.com/sh/a9zviv7fz0dv7co/AABMNfZWzxUFUd8VszbAwlSRa?dl=0)
 
 ## Run the optimisation
 The file doclassification_regression.py in the folder machine_learning_hep is the main script you will use to perform the analysis. This macro provides several functionalities. 
 
 ### Choose your classification problem
-You can select the type of optimisation problem you want to perform. In our case we will keep the default values, which are the one needed for doing the Lambdac study. 
+You can select the type of optimisation problem you want to perform. In our case we will keep the default values, which are the one needed for doing the &Lambda;<sub>c</sub> study. 
 ``` 
 mltype = "BinaryClassification"
 mlsubtype = "HFmeson"
 case = "Lc"
 ``` 
-### Choose your classification problem
+### Choose the transverse momentum region
 You can select the transverse momentum region you want to consider in the optimisation. In our case we will focus one range from 2 to 4 GeV/c as in the default settings. 
 ``` 
 var_skimming = ["pt_cand_ML"]
@@ -72,20 +72,20 @@ By setting the parameter
 ``` 
 loadsampleoption = 1
 ``` 
-you prepare the ML sample. In our analysis case, signal candidates will be taken from Monte-Carlo simulations and 100 background candidates will be taken from data in a region of mass where no signal is present (called side-band regions).
+you prepare the ML sample. In our analysis case, signal candidates will be taken from Monte-Carlo simulations and 1000 background candidates will be taken from data in a region of mass where no signal is present (called side-band regions).
 
 ### Prepare your training and testing sample : 
 By activating one (or more) of these bit you will activate different types of algorithms. 
 ``` 
-activate_scikit = 1
+activate_scikit = 0
 activate_xgboost = 1
 activate_keras = 0
 ``` 
-For a first look, we suggest to use XGBoost algorithms, which is the fastest. 
+For a first look, we suggest to use the XGBoost algorithm, which is the fastest. 
 
 
 ### Do the training and the testing: 
-By activating the two bits you will tell the script to run the training and the testing of your algorithms to identify the best parameters of your algorithms. In the training step, the trained models will be saved locally. In the testing step, a dataframe and a new TTree with the probabilities obtained for each algorithm for each candidate will be saved. 
+By activating this two bits you will tell the script to run the training and the testing of your algorithms. In the training step, the trained models will be saved locally. In the testing step, a dataframe and a new TTree with the probabilities obtained for each algorithm for each candidate will be saved. 
 ``` 
 dotraining = 1
 dotesting = 1
