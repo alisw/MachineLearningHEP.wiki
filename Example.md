@@ -37,7 +37,7 @@ Download from lxplus the two files that contain data and Monte Carlo &Lambda;<su
 ``` 
 cd machine_learning_hep/data
 mkdir inputroot
-scp <my_cern_user>@lxplus.cern.ch:/afs/cern.ch/work/g/ginnocen/public/exampleInputML/*.root .
+scp <my_cern_user>@lxplus.cern.ch:/afs/cern.ch/work/g/ginnocen/public/exampleInputML/*.root ./inputroot/
 ``` 
 
 If you don't have a lxplus account, you can find the same files in this dropbox folder: [inputroot](https://www.dropbox.com/sh/a9zviv7fz0dv7co/AABMNfZWzxUFUd8VszbAwlSRa?dl=0)
