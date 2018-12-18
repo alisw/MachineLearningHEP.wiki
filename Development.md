@@ -7,6 +7,12 @@ If you want to contribute to this package, the workflow is basically the followi
 4. [make local validation tests](#local-validations)
 5. when ready, [create a pull request](#creating-a-new-pr) (PR) to the upstream repository's `master` branch
 
+## Coding guidelines
+* Keep your code consistent and concise!
+* Put comments when necessary or useful - this really helps
+* Choose meaningful names for functions and variables, that can sometimes even replace a comment
+* Try to avoid defining variables in the global scope
+
 ## Creating a new PR
 Try to focus on one major extensions/change per PR. A PR can consist of multiple commits. However, keep the history extension concise and don't spoil it with many small commits. The additional history should reflect the main steps of your development. If you have many small commits (which may be the case since you want to keep track locally) you might want to squash some of those together before creating the PR. In that case, have a look [here](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History). Rewriting the history is in that case safe because it is only you working on your branch in your fork. Of course, rewriting the history of branches different people work on can be dangerous.
 
