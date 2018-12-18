@@ -4,7 +4,7 @@ In this tutorial you will learn how to optimize the selection of a rare particle
 in proton-proton and heavy-ion collisions at the Large Hadron Collider at CERN. The goal of the exercise is to measure the production rate of this particle, which carries very fundamental information about the Quark-gluon plasma.
 
 <p align="center">
-<img src="https://github.com/ginnocen/MachineLearningHEP/blob/master/figures/Lambda_peak.png" height="450" />
+<img src="https://github.com/ginnocen/MachineLearningHEP/blob/master/figures/Lambda_peak.png" height="400" />
 </p>
 
 ## The challenge: separate signal from background!
@@ -19,7 +19,7 @@ Selection variables (or features) can be used to discriminate between signal and
 As shown in the plot below, the distributions of the selection variables can be significantly different for signal and background candidates.
 
 <p align="center">
-<img src="https://github.com/ginnocen/MachineLearningHEP/blob/master/figures/SelectionVar.png" height="450" />
+<img src="https://github.com/ginnocen/MachineLearningHEP/blob/master/figures/SelectionVar.png" height="300" />
 </p>
 
 We want to define an optimal selection, which makes use of all the useful selection variables to increase the purity of our signal sample. The complete list of selection variables for this analysis (and for all the others) can be found in our database file [&Lambda;<sub>c</sub> variables](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/data/database_ml_parameters.yml#L63)
@@ -28,7 +28,7 @@ We want to define an optimal selection, which makes use of all the useful select
 Since we extract the amount of signal on a statistical basis (via a fit) we cannot know, in the data, if one candidate is a signal or a background candidate. We can however use a trick to prepare our machine learning sample. We therefore get signal events from dedicated simulations where we identify signal candidates. On the other side, we get background candidates from real data after excluding the region where we can have real signals (green regions in the figure).
 
 <p align="center">
-<img src="https://github.com/ginnocen/MachineLearningHEP/blob/master/figures/SideBands.png" height="450" />
+<img src="https://github.com/ginnocen/MachineLearningHEP/blob/master/figures/SideBands.png" height="400" />
 </p>
 
 ## Get some input data!
