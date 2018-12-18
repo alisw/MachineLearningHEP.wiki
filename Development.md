@@ -7,6 +7,11 @@ If you want to contribute to this package, the workflow is basically the followi
 4. [make local validation tests](#local-validations)
 5. when ready, create a pull request (PR) to the upstream repository's `master` branch
 
+## Creating a new PR
+Try to focus on one major extensions/change per PR. A PR can consist of multiple commits. However, keep the history extension concise and don't spoil it with many small commits. The additional history should reflect the main steps of your development. If you have many small commits (which may be the case since you want to keep track locally) you might want to squash some of those together before creating the PR. In that case, have a look [here](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History). Rewriting the history is in that case safe because it is only you working on your branch in your fork. Of course, rewriting the history of branches different people work on can be dangerous.
+
+Depending on the scope of your changes more detailed commit message could make sense. In that case provide a short commit message (~80-100 characters) along with a more detailed one pointing out your developments. Especially, when there are changes in the user API that makes a lot of sense. In the latter case, once your PR is merged, please update the [Wiki](https://github.com/ginnocen/MachineLearningHEP/wiki) if necessary.
+
 ## Commenting on PRs
 From time to time it might make sense to have a look at open PRs. If you have an idea, comments etc. concerning a specific PR, comment on that. 
 
