@@ -3,7 +3,7 @@ After having [installed](https://github.com/ginnocen/MachineLearningHEP/wiki/Ins
 ```bash
 ml-doclassification-regression
 ```
-*NOTE* You need to run inside the directory $REPO/machine_learning_hep since there are still some hard-coded links especially to data files which will be changed.
+**NOTE** You need to run inside the directory $REPO/machine_learning_hep since there are still some hard-coded links especially to data files which will be changed.
 
 If you want to inspect the defaults and dump them as a YAML file you can do so 
 ```bash
@@ -53,4 +53,4 @@ ml-doclassification-regression -c $CONFIG_YAML
 ```
 in which case the parameters are read from the input.
 
-NOTE There are some dependencies e.g. "dotesting" without running "dortaining" before doesn't make sense but it is not caught yet. Activating/deactivating models or en-/disabling "dogridsearch" is completely fine. Also, stick to the value types in the config. For instance don't put a scalar for "varmax" since this is a list. The configuration will become much more safe in January next year.
+**NOTE** There are some dependencies e.g. "dotesting" without running "dortaining" before doesn't make sense but it is not caught yet. Activating/deactivating models or en-/disabling "dogridsearch" is completely fine. Also, stick to the value types in the config. For instance don't put a scalar for "varmax" since this is a list. The configuration will become much more safe in January next year.
