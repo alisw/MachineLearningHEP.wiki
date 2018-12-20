@@ -4,6 +4,8 @@
 
 [Installation](Installation)
 
+[Basic usage](Basic usage)
+
 [Example](Example)
 
 [Your analysis](Myanalysis)
