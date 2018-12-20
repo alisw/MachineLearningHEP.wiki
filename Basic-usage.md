@@ -3,7 +3,7 @@ After having [installed](https://github.com/ginnocen/MachineLearningHEP/wiki/Ins
 ```bash
 ml-doclassification-regression
 ```
-NOTE You need to run inside the directory $REPO/machine_learning_hep since there are still some hard-coded links especially to data files which will be changed.
+*NOTE* You need to run inside the directory $REPO/machine_learning_hep since there are still some hard-coded links especially to data files which will be changed.
 
 If you want to inspect the defaults and dump them as a YAML file you can do so 
 ```bash
