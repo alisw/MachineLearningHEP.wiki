@@ -7,7 +7,7 @@ ml-doclassification-regression
 
 If you want to inspect the defaults and dump them as a YAML file you can do so 
 ```bash
-ml-doclassification-regression ---dump-default-config $DEFAULT_YAML
+ml-doclassification-regression --dump-default-config $DEFAULT_YAML
 ```
 where `$DEFAULT_YAML` is the path to the file which will be created. It will look like
 ```yaml
