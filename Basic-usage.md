@@ -7,7 +7,7 @@ ml-doclassification-regression
 
 If you want to inspect the defaults and dump them as a YAML file you can do so 
 ```bash
-ml-doclassification-regression --dump-default-config $DEFAULT_YAML
+ml-doclassification-regression --dump-default-config default.yaml
 ```
 where `$DEFAULT_YAML` is the path to the file which will be created. It will look like
 ```yaml
@@ -49,7 +49,7 @@ varmin:
 # Changing parameters on-the-fly
 If you want to tweak parameters (e.g. you are developing and testing) you can first dump the default configuration as explained above and then change the parameters you want. If that's done, do
 ```bash
-ml-doclassification-regression -c $CONFIG_YAML
+ml-doclassification-regression -c default.yaml
 ```
 in which case the parameters are read from the input.
 
