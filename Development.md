@@ -11,7 +11,16 @@ If you want to contribute to this package, the workflow is basically the followi
 * Keep your code consistent and concise!
 * Put comments when necessary or useful - this really helps
 * Choose meaningful names for functions and variables, that can sometimes even replace a comment
-* Try to avoid defining variables in the global scope
+* Try to avoid variables in the global scope
+
+### Formatting
+The formatting guidelines follow the [PEP8 coding conventions](https://www.python.org/dev/peps/pep-0008/). You can enforce this style using [autopep8](https://pypi.org/project/autopep8/) which can be installed using `pip`. The basic usage is
+```
+autopep8 --max-line-length=100 machine_learning_hep
+```
+which shows the changes.
+Note that in some cases `pylint` might complain since the formatting rules are not 100% identical which can happen in corner cases.
+In-place changes can be made by adding the `--in-place` flag. If you do that after committing please squash and don't add an additional 'Enforce format'-like commit.
 
 ## Creating a new PR
 Try to focus on one major extensions/change per PR. A PR can consist of multiple commits. However, keep the history extension concise and don't spoil it with many small commits. The additional history should reflect the main steps of your development. If you have many small commits (which may be the case since you want to keep track locally) you might want to squash some of those together before creating the PR. In that case, have a look [here](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History). Rewriting the history is in that case safe because it is only you working on your branch in your fork. Of course, rewriting the history of branches different people work on can be dangerous.
