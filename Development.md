@@ -40,7 +40,7 @@ To have better overview, add corresponding labels to your issue and refer to oth
 ## Local validations
 Make sure that what you implemented makes at least sense in your environment before opening a PR. [pylint](http://pylint.pycqa.org/en/latest/) is used to ensure the code is correctly written and in a uniform format: pylint's configuration can be found in the `.pylintrc` file in the repository's root directory.
 
-You can run the full validation (the same used to evaluate your PRs) by running:
+You can run the full validation (the same used to evaluate your PRs) by running the following from the top directory of the project:
 
 ```bash
 ci/run-tests.sh
@@ -49,7 +49,7 @@ ci/run-tests.sh
 This may be time-consuming as it will test _every_ Python file in the repository. You can simply run `pylint` on the files you have changed if you want:
 
 ```bash
-pylint MachineLearningHEP/myfile.py
+pylint <somefile.py>
 ```
 
 If you run it from the root directory of your repository, the configuration file will be picked up automatically.
