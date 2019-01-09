@@ -5,7 +5,24 @@ ml-doclassification-regression
 ```
 **NOTE** You need to run inside the directory $REPO/machine_learning_hep since there are still some hard-coded links especially to data files which will be changed.
 
-If you want to inspect the defaults and dump them as a YAML file you can do so 
+The `--help` flag shows everything which can be configure or requested from the command line
+```bash
+usage: ml-doclassification-regression [-h] [-c CONFIG]
+                                      [--dump-default-config DUMP_DEFAULT_CONFIG]
+                                      [--debug] [--logfile LOGFILE]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -c CONFIG, --config CONFIG
+                        config YAML file, do -d <path> to get YAML file with
+                        defaults at <path>
+  --dump-default-config DUMP_DEFAULT_CONFIG
+                        get default YAML config file
+  --debug               turn in debug information
+  --logfile LOGFILE     specify path to log file
+```
+
+If you want to inspect the configuration defaults and dump them as a YAML file you can do so 
 ```bash
 ml-doclassification-regression --dump-default-config default.yaml
 ```
