@@ -38,6 +38,7 @@ There are 5 levels:
 3. error: `logger.error("An error...")`, this can be seen as a serious warning
 4. critical: `logger.critical("Something went completely wrong...")`,  the message will be printed and the execution is aborted
 5. debug: `logger.debug("A debug message...")`, will only be logged if the flag `--debug` is passed on the command
+
 The logging can be forwarded to a file using the flag `--logfile <somelogfile>`.
 
 ## Creating a new PR
