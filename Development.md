@@ -33,11 +33,11 @@ will get you the function to get the logger. Obtaining the actual logger object 
 logger = get_logger()
 ```
 There are 5 levels:
-* info: `logger.info("An info...")`
-* warning: `logger.warning("A warning...")`
-* error: `logger.error("An error...")`, this can be seen as a serious warning
-* critical: `logger.critical("Something went completely wrong...")`,  the message will be printed and the execution is aborted
-* debug: `logger.debug("A debug message...")`, will only be logged if the flag `--debug` is passed on the command
+1. info: `logger.info("An info...")`
+2. warning: `logger.warning("A warning...")`
+3. error: `logger.error("An error...")`, this can be seen as a serious warning
+4. critical: `logger.critical("Something went completely wrong...")`,  the message will be printed and the execution is aborted
+5. debug: `logger.debug("A debug message...")`, will only be logged if the flag `--debug` is passed on the command
 The logging can be forwarded to a file using the flag `--logfile <somelogfile>`.
 
 ## Creating a new PR
