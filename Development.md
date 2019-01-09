@@ -39,7 +39,7 @@ There are 5 levels:
 4. critical: `logger.critical("Something went completely wrong...")`,  the message will be printed and the execution is aborted
 5. debug: `logger.debug("A debug message...")`, will only be logged if the flag `--debug` is passed on the command
 
-The logging can be forwarded to a file using the flag `--logfile <somelogfile>`.
+The logging can be forwarded to a file using the flag `--logfile <somelogfile>` on the command line.
 
 ## Creating a new PR
 Try to focus on one major extensions/change per PR. A PR can consist of multiple commits. However, keep the history extension concise and don't spoil it with many small commits. The additional history should reflect the main steps of your development. If you have many small commits (which may be the case since you want to keep track locally) you might want to squash some of those together before creating the PR. In that case, have a look [here](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History). Rewriting the history is in that case safe because it is only you working on your branch in your fork. Of course, rewriting the history of branches different people work on can be dangerous.
