@@ -24,7 +24,7 @@ Note that in some cases `pylint` might complain since the formatting rules are n
 In-place changes can be made by adding the `--in-place` flag. If you do that after committing please squash and don't add an additional 'Enforce format'-like commit.
 
 ## Using the logger
-The package provides a small logger utility based on Python's `logging` module. If you want to use it somewhere, the import
+The package provides a small logger utility based on Python's `logging` module which should be used whenever you want to add some verbosity to your code. Please avoid messages via `print()` since everyone would come up with a new format e.g. for error or debug messages. If you want to use it somewhere, the import
 ```python
 from machine_learning_hep.logger import get_logger
 ```
