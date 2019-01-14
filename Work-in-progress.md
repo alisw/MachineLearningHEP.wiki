@@ -1,3 +1,2 @@
-# Work in progress
+# Configurable Keras models
 
-## C
