@@ -67,10 +67,26 @@ test_frac: 0.2
 ```
 
 # Changing parameters on-the-fly
-If you want to tweak parameters (e.g. you are developing and testing) you can first dump the default configuration as explained above and then change the parameters you want. If that's done, do
+
+## Run configuration
+
+If you want to tweak steering parameters (e.g. you are developing and testing) you can first dump the default configuration as explained above and then change the parameters you want. If that's done, do
 ```bash
 ml-doclassification-regression -c default.yaml
 ```
 in which case the parameters are read from the input.
 
 **NOTE** There are some dependencies e.g. "dotesting" without running "dortaining" before doesn't make sense but it is not caught yet. Activating/deactivating models or en-/disabling "dogridsearch" is completely fine. Also, stick to the value types in the config. For instance don't put a scalar for "varmax" since this is a list. The configuration will become much more safe in January next year.
+
+## Model parameters
+
+It is also possible to change some model parameters. First, get the model configuration with
+```bash
+ml-doclassification-regression --dump-default-models $DEFAULT_MODELS
+```
+In `$DEFAULT_MODELS` all parameters which can be changed are listed. After applying the desired changes and assuming the new model file is $MODELS run
+```bash
+ml-doclassification-regression -m $MODELS
+```
+
+The arguments `-c` and `-m` work together or alone.
