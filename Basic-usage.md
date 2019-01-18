@@ -7,19 +7,12 @@ ml-doclassification-regression
 
 The `--help` flag shows everything which can be configure or requested from the command line
 ```bash
-usage: ml-doclassification-regression [-h] [-c CONFIG]
+usage: ml-doclassification-regression [-h]
                                       [--dump-default-config DUMP_DEFAULT_CONFIG]
-                                      [--debug] [--logfile LOGFILE]
-
-optional arguments:
-  -h, --help            show this help message and exit
-  -c CONFIG, --config CONFIG
-                        config YAML file, do -d <path> to get YAML file with
-                        defaults at <path>
-  --dump-default-config DUMP_DEFAULT_CONFIG
-                        get default YAML config file
-  --debug               turn in debug information
-  --logfile LOGFILE     specify path to log file
+                                      [--dump-default-models DUMP_DEFAULT_MODELS]
+                                      [-c LOAD_RUN_CONFIG]
+                                      [-m LOAD_MODEL_CONFIG] [--debug]
+                                      [--logfile LOGFILE]
 ```
 
 If you want to inspect the configuration defaults and dump them as a YAML file you can do so 
@@ -28,24 +21,40 @@ ml-doclassification-regression --dump-default-config default.yaml
 ```
 where `$DEFAULT_YAML` is the path to the file which will be created. It will look like
 ```yaml
-activate_keras: 0
-activate_scikit: 0
-activate_xgboost: 1
-applytodatamc: 1
+activate_models:
+  BinaryClassification:
+    keras:
+      simple_one_layer_binary_class: false
+      simple_two_layer_binary_class: true
+    scikit:
+      adaboost_classifier: true
+      decision_tree_classifier: true
+      random_forest_classifier: true
+    xgboost:
+      xgboost_classifier: true
+  Regression:
+    scikit:
+      lasso: true
+      linear_regression: true
+      ridge: true
+applytodatamc: true
+binmax: 4
+binmin: 2
 case: Lc
-doROC: 1
-doboundary: 1
-docorrelation: 0
-docrossvalidation: 1
-dogridsearch: 0
-doimportance: 1
-dolearningcurve: 1
-dopca: 0
-dopltregressionxy: 0
-dostandard: 0
-dotesting: 1
-dotraining: 1
-loadsampleoption: 1
+doROC: true
+doboundary: true
+docorrelation: false
+docrossvalidation: true
+dogridsearch: false
+doimportance: true
+dolearningcurve: true
+dopca: false
+dopltregressionxy: false
+dosignifopt: false
+dostandard: false
+dotesting: true
+dotraining: true
+loadsampleoption: true
 mlsubtype: HFmeson
 mltype: BinaryClassification
 ncores: -1
@@ -55,12 +64,6 @@ nkfolds: 5
 rnd_shuffle: 12
 rnd_splt: 12
 test_frac: 0.2
-var_skimming:
-- pt_cand_ML
-varmax:
-- 4
-varmin:
-- 2
 ```
 
 # Changing parameters on-the-fly
