@@ -1,11 +1,18 @@
 # Running with defaults
-After having [installed](https://github.com/ginnocen/MachineLearningHEP/wiki/Installation) the package, you can run the entire machinery with its default settings via
+
+After having [installed](https://github.com/ginnocen/MachineLearningHEP/wiki/Installation) the package, some default data can be obtained first to be run over. Run
+```
+ml-get-data
+```
+which downloads the data to `~/.machine_learning_data` occupying roughly 500 MB. 
+Then you can run the entire machinery with its default settings via
 ```bash
 ml-doclassification-regression
 ```
-**NOTE** You need to run inside the directory $REPO/machine_learning_hep since there are still some hard-coded links especially to data files which will be changed.
 
-The `--help` flag shows everything which can be configure or requested from the command line
+# Further command line arguments
+
+There are a few optional command line argument
 ```bash
 usage: ml-doclassification-regression [-h]
                                       [--dump-default-config DUMP_DEFAULT_CONFIG]
@@ -15,9 +22,15 @@ usage: ml-doclassification-regression [-h]
                                       [--logfile LOGFILE]
 ```
 
-If you want to inspect the configuration defaults and dump them as a YAML file you can do so 
+# Logging
+
+Logging in the terminal is always enabled. Additional debug information can be obtained with the `--debug` flag. The logging can also be written to a file via `--logfile $LOGFILE`.
+
+# Inspect default settings
+
+E. g. if you want to inspect the configuration defaults and dump them as a YAML file you can do so 
 ```bash
-ml-doclassification-regression --dump-default-config default.yaml
+ml-doclassification-regression --dump-default-config $DEFAULT_YAML
 ```
 where `$DEFAULT_YAML` is the path to the file which will be created. It will look like
 ```yaml
@@ -90,7 +103,3 @@ ml-doclassification-regression -m $MODELS
 ```
 
 The arguments `-c` and `-m` work together or alone.
-
-# Logging
-
-Logging in the terminal is always enabled. Additional debug information can be obtained with the `--debug` flag. The logging can also be written to a file via `--logfile $LOGFILE`.
