@@ -90,3 +90,7 @@ ml-doclassification-regression -m $MODELS
 ```
 
 The arguments `-c` and `-m` work together or alone.
+
+# Logging
+
+Logging in the terminal is always enabled. Additional debug information can be obtained with the `--debug` flag. The logging can also be written to a file via `--logfile $LOGFILE`.
