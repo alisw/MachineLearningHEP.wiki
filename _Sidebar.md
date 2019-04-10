@@ -7,7 +7,3 @@
 [Package description](Package-Description)
 
 [Usage](Usage)
-
-[Development](Development)
-
-[Work in progress](Work-in-progress)
