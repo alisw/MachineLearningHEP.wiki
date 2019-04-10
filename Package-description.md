@@ -1,5 +1,7 @@
 # Analysis package description: 
 
+This package is meant to run fast parallel analysis and machine learning optimization using modern servers with Python and Pandas. In order to start your analysis you need a list of unmerged flat ROOT TTrees for data and MC. For full compatibility, it is recommended to produce your TTrees using the same format presented in https://github.com/ginnocen/ALICETreeCreator. 
+
 - Tree to Pandas DataFrame conversion
 - Skimming : dataframes are selected according to good run list, event selection, minimum pT
 - Optimization: 
