@@ -6,7 +6,7 @@
 
 [Package description](Package-Description)
 
-[Example](Example)
+[Usage](Usage)
 
 [Development](Development)
 
