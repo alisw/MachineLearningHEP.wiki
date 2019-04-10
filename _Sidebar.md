@@ -4,7 +4,7 @@
 
 [Installation](Installation)
 
-[Package Description](Package-Description)
+[Package description](Package-Description)
 
 [Example](Example)
 
