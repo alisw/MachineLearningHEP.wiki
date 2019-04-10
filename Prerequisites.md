@@ -14,7 +14,7 @@ If you want to use another version change the path accordingly.
 ```
 git clone http://github.com/root-project/root.git
 cd root
-git checkout -b v6-10-08 v6-10-08
+git checkout -b v6-14-02 v6-14-02
 cd ..
 mkdir build
 sudo chown -R $(whoami):$(id -g -n $(whoami)) build
@@ -54,7 +54,7 @@ If you want to use another version change the path accordingly.
 ```
 git clone http://github.com/root-project/root.git
 cd root
-git checkout -b v6-10-08 v6-10-08
+git checkout -b v6-14-02 v6-14-02
 cd ..
 mkdir build
 sudo chown -R $(whoami):$(id -g -n $(whoami)) build
@@ -67,4 +67,3 @@ make -j<num_core_to_use>
 ```
 source build/bin/thisroot.sh
 ```
-
