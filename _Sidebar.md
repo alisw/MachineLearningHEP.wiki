@@ -2,6 +2,8 @@
 
 [Prerequisites](Prerequisites)
 
+[Installation](Installation)
+
 [Basic usage](Basic-usage)
 
 [Example](Example)
