@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Prerequisites](Prerequisites)
+[Prerequisites](Prerequisites and installation)
 
 [Installation](Installation)
 
