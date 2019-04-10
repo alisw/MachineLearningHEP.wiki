@@ -9,5 +9,3 @@ This page provides is meant to guide you through the MachineLearningHEP package.
 - In [Development](https://github.com/ginnocen/MachineLearningHEP/wiki/Development) you will learn how to contribute to the project. 
 
 # Get started!
-
-![LHC Particle](figures/LHCparticle.jpg)
