@@ -1,6 +1,6 @@
-# Running with defaults
+> # Running with defaults
 
-After having [installed](https://github.com/ginnocen/MachineLearningHEP/wiki/Installation) the package, some default data can be obtained first to be run over. Run
+> After having [installed](https://github.com/ginnocen/MachineLearningHEP/wiki/Installation) the package, some default data can be obtained first to be run over. Run
 ```
 ml-get-data
 ```
