@@ -1,7 +1,5 @@
 [Home](Home)
 
-[Prerequisites](Prerequisites and installation)
-
 [Installation](Installation)
 
 [Basic usage](Basic-usage)
