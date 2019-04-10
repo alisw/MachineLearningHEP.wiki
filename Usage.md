@@ -14,3 +14,15 @@ The package uses three databases to perform the analysis:
 - **pkl_final**: path where the final merged analysis pickle (with ML decision) will be stored
 - **var_all**: total list of variables that will be stored in the pickles
 - **var_training**: list of variables used for the training 
+
+## **run database** [link](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/default_complete.yml): in this database one has to activate the steps (described before) that one wants to activate. In particular:
+- **conversion**
+- **skimming**
+- **merging**
+- **machine learning**
+- **analysis std**
+- **analysis ml**
+- **analysis standard with custom cuts**
+- **produce efficiency and invariant mass**
+
+
