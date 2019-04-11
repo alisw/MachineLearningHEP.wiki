@@ -15,7 +15,7 @@ The package uses three databases to perform the analysis:
 - **var_all**: total list of variables that will be stored in the pickles
 - **var_training**: list of variables used for the training 
 
-## **run database** [link](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/default_complete.yml): in this database one has to activate the steps (described before) that one wants to activate. In particular:
+## **run database** [link](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/default_complete.yaml): in this database one has to activate the steps (described before) that one wants to activate. In particular:
 - **conversion**
 - **skimming**
 - **merging**
