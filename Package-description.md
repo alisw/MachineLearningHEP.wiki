@@ -20,8 +20,8 @@ Trained models are saved and made available for analysis
 
 ## General structure: 
 To run the package on any analysis you have to configure two databases:
-- [default_complete.yaml](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/default_complete.yaml) is used to activate or deactivate a given step in the analysis chain (conversion, skimming, optimization). The first entry od the database also specify which analysis you want to perform (default is LcpK0s_multiplicity_test)
-- [database_ml_parameters_**case**.yml](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/data/database_ml_parameters_LcpK0s_multiplicity_test.yml): is the database (one for each analysis) that contains all the parameters used for running the analysis. If you want to include a brand new analysis you will have to create a new file of this type where you will store all the important parameters of your analysis.
+- [default_complete.yaml](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/default_complete.yaml) is used to activate or deactivate a given step in the analysis chain (conversion, skimming, optimization). The first entry od the database also specify which analysis you want to perform (default is LcpK0s_multiplicity_test). More details how to configure this database can be found [here](https://github.com/ginnocen/MachineLearningHEP/wiki/defaultdatabase) 
+- [database_ml_parameters_**case**.yml](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/data/database_ml_parameters_LcpK0s_multiplicity_test.yml): is the database (one for each analysis) that contains all the parameters used for running the analysis. If you want to include a brand new analysis you will have to create a new file of this type where you will store all the important parameters of your analysis. More details how to configure this database can be found [here](https://github.com/ginnocen/MachineLearningHEP/wiki/configurationdatabase) 
 
 
 ## How to run it: 
