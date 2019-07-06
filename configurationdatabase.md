@@ -18,4 +18,11 @@ LcpK0s_multiplicity_test:
 ```
 The first part of the database includes the parameters needed to perform the conversion and skimming step. 
 In particular:
-- *sel_reco_unp*: is the selection applied at the conversion stage on the reco candidates
+- **sel_reco_unp**: is the selection applied at the conversion stage on the reco candidates
+- **sel_reco_singletrac_unp**: option to apply single track selection at the unpacking level. In most of the cases this selection is already preapplied at the level of the TTree creation
+- **sel_gen_unp**: is the selection applied at the conversion stage on the gen candidates
+- **sel_cen_unp**: centrality selection applied at the conversion stage
+- **sel_reco_skim**: is the selection applied at the skimming stage on the reco candidates
+- **sel_reco_skim**: is the selection applied at the skimming stage on the reco candidates
+- **sel_skim_binmin, sel_skim_binmax**: ranges used to bin the converted dataframes in skimmed dataframes. At the skimming level indeed the pandas dataframe is splitted into several subdataframes according to the value of a given variable. This is typically done in bins of pT if you are performing an analysis vs pt. 
+- **var_binning**: here you define the variable name used for splitting the datasets (e.g. pt_cand or multiplicity)
