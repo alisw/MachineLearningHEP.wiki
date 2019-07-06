@@ -24,10 +24,13 @@ To run the package on any analysis you have to configure two databases:
 - [database_ml_parameters_**case**.yml](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/data/database_ml_parameters_LcpK0s_multiplicity_test.yml): is the database (one for each analysis) that contains all the parameters used for running the analysis. If you want to include a brand new analysis you will have to create a new file of this type where you will store all the important parameters of your analysis. More details how to configure this database can be found [here](https://github.com/ginnocen/MachineLearningHEP/wiki/configurationdatabase) 
 
 
-## How to run it: 
-Once you have configured both the databases you simply run the following script interactively [do_entire_analysis.py](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/do_entire_analysis.py) as:
+## How to run a simple test: 
+If you just want to get started with a very small dataset, please download this folder https://www.dropbox.com/sh/05qj33dxu8ksyqn/AADq6i1Ip-Svl2nMQZTV2mTpa?dl=0 and place it in your home directory
+as /Users/gianmicheleinnocenti/samplesMLexample.
 
+Then simply run the following script from the directory MachineLearningHEP/machine_learning_hep
 ```
 python do_entire_analysis.py
 ``` 
-from the directory MachineLearningHEP/machine_learning_hep
+
+You will be running an example analysis of Lc vs multiplicity configured in the database [database_ml_parameters_**case**.yml](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/data/database_ml_parameters_LcpK0s_multiplicity_test.yml).
