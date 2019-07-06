@@ -16,3 +16,14 @@ Trained models are saved and made available for analysis
 - **Model application on data and MC**: unmerged dataframes are processed. Candidates are selected according to standard analysis cuts or according to a loose cut on ML probability
 - **Data merging**: Merged dataframes are created with candidates selected by the standard analysis or the ML probability
 - **Invariant mass and efficiency building**: On the merged dataset, invariant mass spectra and efficiency plots are created and stored in the same ROOT format as the regular task output (AnalysisResults.root)
+
+
+## General structure: 
+To run the package on any analysis you have to configure two databases:
+- default_complete.yaml (https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/default_complete.yaml) is used to activate or deactivate a given step in the analysis chain (conversion, skimming, optimization). The first entry od the database also specify which analysis you want to perform (default is LcpK0s_multiplicity_test)
+- database_ml_parameters_**case**.yml: is the database (one for each analysis) that contains all the parameters used for running the analysis. If you want to include a brand new analysis you will have to create a new file of this type where you will store all the important parameters of your analysis.
+
+
+## How to run it: 
+Once you have configured both the databases you simply run the following script interactively (https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/do_entire_analysis.py) as 
+
