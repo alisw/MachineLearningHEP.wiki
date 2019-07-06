@@ -33,4 +33,4 @@ Then simply run the following script from the directory MachineLearningHEP/machi
 python do_entire_analysis.py
 ``` 
 
-You will be running an example analysis of Lc vs multiplicity configured in the database [database_ml_parameters_**case**.yml](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/data/database_ml_parameters_LcpK0s_multiplicity_test.yml).
+You will be running an example analysis of Lc vs multiplicity configured in the database [database](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/data/database_ml_parameters_LcpK0s_multiplicity_test.yml).
