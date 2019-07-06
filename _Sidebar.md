@@ -4,6 +4,6 @@
 
 [Installation](Installation)
 
-[Package description](Package-Description)
+[Package description and usage](Package-Description)
 
 [DocumentationCuts](DocumentationCuts)
