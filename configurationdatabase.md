@@ -1,11 +1,21 @@
 ## Intro
-This package is meant to run fast parallel analysis and machine learning optimization using modern servers with Python and Pandas. In order to start your analysis you need a list of unmerged flat ROOT TTrees for data and MC. For full compatibility, it is recommended to produce your TTrees using the same format presented in https://github.com/ginnocen/ALICETreeCreator. The TTrees have be saved in a folder preserving the standard Grid 
-folder structure (E.g.production/child_1/0001/AnalysisResults.root).
+In this tutorial you will learn the meaning of the most important parameters of the MLHEP package. 
+```
+LcpK0s_multiplicity_test:
+  mass: 2.2864
+  sel_reco_unp: "pt_cand>4 and pt_cand<8"
+  sel_reco_singletrac_unp : null
+  sel_gen_unp: "pt_cand>4 and pt_cand<8 and abs(z_vtx_gen)<10"
+  sel_cen_unp: null
+  #sel_good_evt_unp: "is_ev_rej == 0"
+  sel_good_evt_unp: null
+  sel_reco_skim: [null,null]
+  sel_gen_skim: [null,null]
+  sel_skim_binmin: [ 0,20] #list of nbins
+  sel_skim_binmax: [20,100] #list of nbins
+  var_binning: n_tracklets
 
-In this tutorial we will go step by step through the package and you will learn the main functionalities and how to run a real optimization on a small dataset.
-
-## General introduction: 
-
-The package performs the following operations: 
-
-- **Conversion**: the flat ROOT TTrees are converted into Pandas Dataframes saved in a pickle format. 
+```
+The first part of the database includes the parameters needed to perform the conversion and skimming step. 
+In particular:
+- *sel_reco_unp*: is the selection applied at the conversion stage on the reco candidates
