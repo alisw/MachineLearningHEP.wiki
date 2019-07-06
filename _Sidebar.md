@@ -6,6 +6,4 @@
 
 [Package description](Package-Description)
 
-[Usage](Usage)
-
 [DocumentationCuts](DocumentationCuts)
