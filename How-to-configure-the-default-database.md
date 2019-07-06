@@ -1,8 +1,5 @@
-## Intro
-This package is meant to run fast parallel analysis and machine learning optimization using modern servers with Python and Pandas. In order to start your analysis you need a list of unmerged flat ROOT TTrees for data and MC. For full compatibility, it is recommended to produce your TTrees using the same format presented in https://github.com/ginnocen/ALICETreeCreator. The TTrees have be saved in a folder preserving the standard Grid 
-folder structure (E.g.production/child_1/0001/AnalysisResults.root).
-
-In this tutorial we will go step by step through the package and you will learn the main functionalities and how to run a real optimization on a small dataset.
+## Description
+The first part of the database
 ```
 case: LcpK0s_multiplicity_test
 download:
@@ -28,34 +25,5 @@ mergingperiods:
     activate: true
   data:
     activate: true
-
-ml_study:   
-  activate: true
-  doscancuts: false
-  applytodatamc: false
-  doroc: true
-  doboundary: false
-  docorrelation: false
-  docrossvalidation: false
-  dogridsearch: false
-  doimportance: false
-  dolearningcurve: true
-  dopca: false
-  dosignifopt: false
-  doefficiency: false
-  dotesting: false
-  dotraining: true
-
-analysis:
-  data:
-    doapply: true
-    domergeapply: true
-    domergeapplyperiods: true
-    histomass: true
-  mc:
-    doapply: true
-    domergeapply: true
-    domergeapplyperiods: true
-    histomass: true
-    efficiency: true
-'''
+```
+allows you to activate the analyses steps that perform conversion, skimming for data and monte carlo. Through the option "merging" and "mergingperiods" you can also create a merged sample of data and MC that includes a fraction of the different sub periods that will be used for the ML optimization.
