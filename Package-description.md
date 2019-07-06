@@ -25,5 +25,5 @@ To run the package on any analysis you have to configure two databases:
 
 
 ## How to run it: 
-Once you have configured both the databases you simply run the following script interactively (https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/do_entire_analysis.py) as 
+Once you have configured both the databases you simply run the following script interactively [do_entire_analysis.py](https://github.com/ginnocen/MachineLearningHEP/blob/master/machine_learning_hep/do_entire_analysis.py) as 
 
