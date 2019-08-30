@@ -291,7 +291,7 @@ Set file names and directories where to store files.
       pkl_skimmed_merge_for_ml_all: /data/Derived/LckINT7HighMultwithJets/vAN-20190810_ROOT6-1/pklskMLallperiods
       pkl_evtcounter_all: /data/Derived/LckINT7HighMultwithJets/vAN-20190810_ROOT6-1/pklevtppallperiod
 ```
-
+Processing details.
 - ```nperiods```: number of periods to be analysed (e.g. LHC16a, b, c, ...)
 - ```nprocessesparallel```: max number of parallel processes
 - ```maxfiles```: max number of files to be processed (-1: all files)
@@ -399,12 +399,10 @@ Significance optimization parameters
                      xgboost_classifierLcpK0spp_dfselection_pt_cand_2.0_4.0.sav,
                      xgboost_classifierLcpK0spp_dfselection_pt_cand_4.0_8.0.sav,
                      xgboost_classifierLcpK0spp_dfselection_pt_cand_8.0_12.0.sav,
-                     xgboost_classifierLcpK0spp_dfselection_pt_cand_12.0_24.0.sav]
-    
+                     xgboost_classifierLcpK0spp_dfselection_pt_cand_12.0_24.0.sav] 
     probcutpresel: 
       data: [0.3,0.3,0.3,0.3,0.3] #list of nbins
       mc: [0.3,0.3,0.3,0.3,0.3] #list of nbins
-
     probcutoptimal: [0.4,0.4,0.4,0.3,0.3] #list of nbins
 ```
 Block where to configure ML model application.
@@ -422,7 +420,6 @@ Block where to configure ML model application.
       sel_binmin2:  [0,0,30,60] #list of var2 splittng nbins
       sel_binmax2: [9999,30,60,100] #list of var2 splitting nbins
       var_binning2: n_tracklets_corr
-      
       sel_an_binmin: [1,2,3,4,5,6,8,12] #list of pt nbins
       sel_an_binmax: [2,3,4,5,6,8,12,24] #list of pt nbins
       binning_matching: [0,1,1,2,2,2,3,4] #list of pt nbins
@@ -443,8 +440,6 @@ Block where to configure ML model application.
                   LckINT7HighMultwithJets/vAN-20190810_ROOT6-1/pp_2017_mc_prodD2H/134_20190811-0107/resultsMBvspt,
                   LckINT7HighMultwithJets/vAN-20190810_ROOT6-1/pp_2018_mc_prodD2H/135_20190811-0107/resultsMBvspt] #list of periods
         resultsallp: LckINT7HighMultwithJets/vAN-20190810_ROOT6-1/pp_mc/prodD2H/resultsMBvspt
-  
-  
       mass_fit_lim: [2.14, 2.48] # region for the fit of the invariant mass distribution [GeV/c^2]
       bin_width: 0.001 # bin width of the invariant mass histogram
       usefit: true
@@ -495,7 +490,7 @@ Block where to configure final analysis. There can be different types of analysi
 - ```dolikelihood```: decide wether to use likelihood fit option
 - ```sigmaarray```: array of sigma values
 - ```FixedSigma```: decide wether to fix sigma or not  
-- ```fitcase``': fit case
+- ```fitcase```: fit case
 - ```latexnamemeson```: Latex format name of the particle under study
 - ```latexbin2var```: Latex format name of the second variable
 - ```nevents```: number of events
