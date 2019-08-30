@@ -92,4 +92,4 @@ validation:
     docreatehisto: false
   plotevents: false
 ```
-Get number of events analysed and for normalization.
+Get number of events analysed and for normalization (taking into account correction due to primary vertex reconstruction efficiency).
