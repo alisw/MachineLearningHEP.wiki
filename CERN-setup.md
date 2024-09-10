@@ -2,7 +2,7 @@
 
 - If you do not use `direnv` yet, add the following to your `.bashrc`/`.zshrc`/...
   ```bash
-  eval "$(direnv hook zsh)"
+  eval "$(direnv hook $SHELL)"
   ```
 
 - Reopen your shell or source the respective rcfile.
