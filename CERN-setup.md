@@ -11,6 +11,7 @@
   ```bash
   layout python /home/jklein/sw/pyenv/versions/3.10.14/bin/python3
   path_add PYTHONPATH /home/jklein/sw/root/install/lib
+  PATH_add /home/jklein/sw/root/install/bin
   path_add LD_LIBRARY_PATH /home/jklein/sw/root/install/lib
   path_add LD_LIBRARY_PATH /home/jklein/sw/RooUnfold/install/lib
   ```
