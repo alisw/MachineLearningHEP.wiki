@@ -9,11 +9,16 @@
 
 - Add a file .envrc with the following content in the root directory of `mlhep` (you might want to start from a fresh clone):
   ```bash
-  layout python /home/jklein/sw/pyenv/versions/3.10.14/bin/python3
-  path_add PYTHONPATH /home/jklein/sw/root/install/lib
-  PATH_add /home/jklein/sw/root/install/bin
-  path_add LD_LIBRARY_PATH /home/jklein/sw/root/install/lib
-  path_add LD_LIBRARY_PATH /home/jklein/sw/RooUnfold/install/lib
+  PYTHON_VERSION=3.10.14
+  ROOT_VERSION=v6-32-04
+  ROOUNFOLD_VERSION=2.0.1
+
+  PREFIX=/home/pyadmin/software_mlhep
+  layout python ${PREFIX}/install/pyenv/versions/${PYTHON_VERSION}/bin/python3
+  path_add PYTHONPATH ${PREFIX}/install/root-${ROOT_VERSION}_py-${PYTHON_VERSION}/lib
+  PATH_add ${PREFIX}/install/root-${ROOT_VERSION}_py-${PYTHON_VERSION}/bin
+  path_add LD_LIBRARY_PATH ${PREFIX}/install/root-${ROOT_VERSION}_py-${PYTHON_VERSION}/lib
+  path_add LD_LIBRARY_PATH ${PREFIX}/build/RooUnfold-${ROOUNFOLD_VERSION}_root-${ROOT_VERSION}_py-${PYTHON_VERSION}
   ```
 
 - Change to the root directory of `mlhep` and run:
