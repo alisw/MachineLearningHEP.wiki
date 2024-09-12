@@ -12,7 +12,7 @@
   direnv allow
   ```
 
-- Install required python packages and development version of `mlhep` using:
+- Install required python packages and development version of `mlhep` using (only needed once):
   ```bash
   pip install -r requirements.txt
   pip install -e .
